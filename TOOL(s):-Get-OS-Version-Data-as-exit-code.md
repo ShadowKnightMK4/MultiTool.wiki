@@ -24,7 +24,7 @@ Let's assume this data for it
 Depending on what is requested in the command line the dwMajor, dwMinor and dwBuild could all be a return value.
 
 CLI Syntax:
-* multitool.exe -osMajor  returns 124
-* multitool.exe -osMinor returns 4
-* multitool.exe -dwBuildNumber: 123467
+* multitool.exe       -osMajor  returns 124
+* multitool.exe       -osMinor returns 4
+* multitool.exe        -dwBuildNumber: 123467
 
